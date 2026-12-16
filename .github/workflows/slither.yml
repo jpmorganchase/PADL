@@ -3,10 +3,10 @@ name: Slither Static Analysis
 on:
   push:
     paths:
-      - 'pyledger/contracts/PADLOnChainBN.sol'
+      - 'padl/pyledger/contracts/PADLOnChainBN.sol'
   pull_request:
     paths:
-      - 'pyledger/contracts/PADLOnChainBN.sol'
+      - 'padl/pyledger/contracts/PADLOnChainBN.sol'
 
 jobs:
   slither:
@@ -20,5 +20,5 @@ jobs:
       - name: Run Slither on PADLOnChainBN.sol
         uses: crytic/slither-action@v0.2.0
         with:
-          target: pyledger/contracts/PADLOnChainBN.sol
+          target: padl/pyledger/contracts/PADLOnChainBN.sol
           slither-config: slither.config.json
