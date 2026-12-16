@@ -16,12 +16,8 @@ The framework explores efficient zero-knowledge proofs for confidential single- 
 
 
 ## Research Paper
-- [PADL] [Private, Auditable, and Distributed Ledger for Financial Institutes
-
-](https://arxiv.org/abs/2501.03808)
-- [PQ-TaDL] [A Practical Post-Quantum Distributed Ledger Protocol for Financial Institutions
-
-](https://arxiv.org/abs/2603.05005)
+- [PADL] [Private, Auditable, and Distributed Ledger for Financial Institutes](https://arxiv.org/abs/2501.03808)
+- [PQ-TaDL] [A Practical Post-Quantum Distributed Ledger Protocol for Financial Institutions](https://arxiv.org/abs/2603.05005)
 - [Northstar] [Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE](https://arxiv.org/abs/2611.34417)
 
 ## License
