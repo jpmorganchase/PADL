@@ -8,7 +8,7 @@ The framework explores efficient zero-knowledge proofs for confidential single- 
 - **Post-Quantum Ledger:** [`pq_zkbp/padl_pq`](pq_zkbp/padl_pq) - Core post-quantum transaction protocol and ledger implementation.
 - **Succinct Proofs & Smart Contracts:** [`pq_zkbp/qpadl_sc`](pq_zkbp/qpadl_sc) - Research towards succinct post-quantum proofs with on-chain verification implementation.
 - **Verifiable FHE:** [`pq_zkbp/qpadl_sc/exp`](pq_zkbp/qpadl_sc/exp) - Experimental verifiable fully homomorphic encryption.
-- **pyledger:** [`pq_zkbp/pyledger`](pq_zkbp/qpadl_sc/exp) - original padl with EC cryptography.
+- **pyledger:** [`padl`](padl) - original padl with EC cryptography.
 
 ## Prerequisites
 - Rust toolchain
@@ -16,9 +16,9 @@ The framework explores efficient zero-knowledge proofs for confidential single- 
 
 
 ## Research Paper
-
-[arXiv:2603.05005](https://arxiv.org/abs/2603.05005)
-
+- [PADL] [arXiv: 2501.03808] (https://arxiv.org/abs/2501.03808)
+- [PQ-TaDL] [arXiv:2603.05005](https://arxiv.org/abs/2603.05005)
+- [Northstar] [arXiv: 2611.34417] (https://arxiv.org/abs/2611.34417)
 
 ## License
 PADL has a Apache v2-style license, as found in the LICENSE file.
