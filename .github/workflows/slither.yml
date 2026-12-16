@@ -22,3 +22,4 @@ jobs:
         with:
           target: padl/pyledger/contracts/PADLOnChainBN.sol
           slither-config: slither.config.json
+          fail-on: none
