@@ -16,9 +16,9 @@ The framework explores efficient zero-knowledge proofs for confidential single- 
 
 
 ## Research Paper
-- [PADL] [arXiv: 2501.03808] (https://arxiv.org/abs/2501.03808)
+- [PADL] [arXiv: 2501.03808](https://arxiv.org/abs/2501.03808)
 - [PQ-TaDL] [arXiv:2603.05005](https://arxiv.org/abs/2603.05005)
-- [Northstar] [arXiv: 2611.34417] (https://arxiv.org/abs/2611.34417)
+- [Northstar] [arXiv: 2611.34417](https://arxiv.org/abs/2611.34417)
 
 ## License
 PADL has a Apache v2-style license, as found in the LICENSE file.
