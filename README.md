@@ -1,29 +1,24 @@
-# PADL
-## Customized & Efficient ZK toolkit for Private and auditable Ledger
+# Post-Quantum PADL
+## Privacy-Preserving and Auditable Distributed Ledger/Token with Post-Quantum Cryptography
 
-PADL is based on zero-knowledge proofs for inter-parties framework for exploring applications for financial institutes. Padl utilises Sigma Protocols and range proofs on homomorphic multi-asset ledger with smart-contracts capability to verify transactions on chain.
+The framework explores efficient zero-knowledge proofs for confidential single- and multi-asset transactions, leveraging lattice-based Sigma protocols, commitment schemes and compact range proofs.
 
-## Env for Private Auditable And Distributed Ledger
-- Padl includes rust lib 'zkbp' wrapped in python, so can be used directly as a python package for using crypto primitives and proof generations. 
-  Rust implementation is highly based on bn254 (Ark-bn254) and secp256k1 from ZenGo-X/curv with bulletproofs, as well as extended ZKP with sigma protocols+range proofs.
-- Padl Smart-Contracts developed in solidity based on ECC for deployment on evm network, providing fast proofs verification for multi-assets tx and implementation of padl-private token.
+## Repository Structure
+
+- **Post-Quantum Ledger:** [`pq_zkbp/padl_pq`](pq_zkbp/padl_pq) - Core post-quantum transaction protocol and ledger implementation.
+- **Succinct Proofs & Smart Contracts:** [`pq_zkbp/qpadl_sc`](pq_zkbp/qpadl_sc) - Research towards succinct post-quantum proofs with on-chain verification implementation.
+- **Verifiable FHE:** [`pq_zkbp/qpadl_sc/exp`](pq_zkbp/qpadl_sc/exp) - Experimental verifiable fully homomorphic encryption.
+- **pyledger:** [`padl`](padl) - original padl with EC cryptography.
+
+## Prerequisites
+- Rust toolchain
+- Python 3.9+
 
 
-### Env. Prerequests
-1. python > 3.8 and Rust.
-
-2. For testing on EVM smart contracts: `nodejs`, and for local evm testing env., for example ganache-cli or geth.
-
-### PADL Installation
-for zkbp:
-pip `install zkbp`
-
-from source:
-clone and run `python setup.py init`
-
-See more examples (pyledger/examples), and tutorials under (./tutorials).
-## PADL Paper
-https://arxiv.org/abs/2501.03808
+## Research Paper
+- [PADL] [Private, Auditable, and Distributed Ledger for Financial Institutes](https://arxiv.org/abs/2501.03808)
+- [PQ-TaDL] [A Practical Post-Quantum Distributed Ledger Protocol for Financial Institutions](https://arxiv.org/abs/2603.05005)
+- [Northstar] [Northstar: Efficient Verifiable Negacyclic Polynomial Arithmetic with Applications to Encrypted Lattice-based Multi-Asset ERC-20 and Verifiable FHE](https://arxiv.org/abs/2611.34417)
 
 ## License
 PADL has a Apache v2-style license, as found in the LICENSE file.
